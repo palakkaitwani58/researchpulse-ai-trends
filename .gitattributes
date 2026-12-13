@@ -1,0 +1,6 @@
+# Files whose exact bytes are checked by SHA-256 (Phase 1 experiment inputs, protocol and
+# run outputs). Disable line-ending conversion so that every checkout, including Windows
+# clones with core.autocrlf=true, reproduces the committed bytes and the recorded hashes.
+results/** -text
+experiments/classification/PROTOCOL.md -text
+experiments/classification/outputs/** -text
