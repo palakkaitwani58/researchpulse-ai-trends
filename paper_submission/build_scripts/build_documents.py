@@ -33,7 +33,8 @@ RESEARCH_QUESTION = ("Can semantic information from paper text, combined with pu
                      "improve the one-year-ahead identification of emerging AI research topics compared with "
                      "count-based approaches?")
 TESTS_PHRASE = "automated tests covering implementation correctness and leakage controls"
-AVAILABILITY_CHECK_DATE = "12 December 2026"
+AVAILABILITY_CHECK_DATE = "13 December 2026"
+REPO_URL = "https://github.com/palakkaitwani58/researchpulse-ai-trends"
 
 
 # ============================================================================ number helpers
@@ -857,11 +858,18 @@ def build_paper():
          "project's Git history, which consists of a single initial commit, and are therefore not itemised here.")
     heading(doc, "Data and Code Availability")
     para(doc,
-         "OpenAlex metadata are available under CC0. Project repository: https://github.com/palakkaitwani58/"
-         "researchpulse-ai-trends. At the time of writing, the Phase 1 experiment directory "
-         "(experiments/classification/, containing the protocol, code, tests and run outputs) is part of the "
-         "project's working copy and has not yet been added to that public repository; the results reported "
-         "here therefore cannot yet be reproduced from the public repository alone. Interactive dashboard: "
+         f"OpenAlex metadata are available under CC0. The public project repository, {REPO_URL} (main "
+         "branch), contains the original pipeline and its outputs, the derived topic-year files used in this "
+         "paper (results/dashboard/), the Phase 1 experiment in experiments/classification/ (protocol, code, "
+         "the 78 tests and the complete outputs of the reported run) and the sources and fact-check of this "
+         "paper (paper_submission/). The Phase 1 analyses use only these committed derived files, whose "
+         "SHA-256 hashes are verified when the experiment runs. Not all data are included: the raw OpenAlex "
+         "records of the analysed sample and the paper embeddings are not in the repository, and because "
+         "OpenAlex changes over time a re-collection yields a different snapshot, so the upstream cleaning, "
+         "embedding and topic-modelling stages (including the novelty and cohesion features) cannot be "
+         "independently regenerated in identical form. A 214 MB raw file of a second, independent 5 % "
+         "sample is also not included (only its collection log is); it was not used in any reported result. "
+         "Interactive dashboard: "
          "https://researchpulse-ai-trends-bedelyfbzkz6olpcxkgu4k.streamlit.app/; when checked on "
          f"{AVAILABILITY_CHECK_DATE}, it redirected anonymous visitors to a Streamlit sign-in page, so "
          "public access could not be confirmed. "
@@ -1049,16 +1057,19 @@ def write_checklist(path: Path):
          "- [ ] You required the statistical corrections listed in the paper (Holm on p-values, exact random null, threshold algorithm, feature audit, removal of the noise ceiling, temporal-dependence wording, LR-parameter and S1 checks).",
          "- [ ] You have read and understood the methods well enough to explain them to your professor.", "",
          "## 4. Availability and links",
-         "- [ ] `experiments/classification/` (code, protocol, tests, run directory) is **untracked** in git, and on 12 December 2026 the public GitHub API returned 404 for `experiments/` in `palakkaitwani58/researchpulse-ai-trends`. The paper states that the results cannot yet be reproduced from the public repository; if you push the directory, update the *Data and Code Availability* paragraph.",
-         "- [ ] ⚠ Dashboard link: on 12 December 2026 an anonymous visit to the app URL was redirected (HTTP 303) to a Streamlit sign-in page (share.streamlit.io/-/auth/app). Check the app's sharing settings so your professor can open it without an account, or remove the link.",
-         "- [ ] README.md still names the repository `palakkaitwani58/ResearchPulse`; the remote is `palakkaitwani58/researchpulse-ai-trends`.",
-         "- [ ] Decide whether to commit your pending one-line change to `app.py` (UTF-8 fix) — not touched by this work.", "",
+         "- [x] `experiments/classification/` and `paper_submission/` are public on the `main` branch of `palakkaitwani58/researchpulse-ai-trends` (pull request #1, merge commit 421bc90). The paper's *Data and Code Availability* paragraph states this.",
+         "- [x] Data not in the repository is disclosed in the paper and README: the raw OpenAlex records of the analysed sample, the embeddings/processed files, and the 214 MB independent-sample JSONL (only its collection log is committed).",
+         "- [x] Line endings of hash-checked files are pinned in `.gitattributes`; without this, Windows clones failed 2 of the 78 tests (input-hash checks).",
+         "- [x] README clone instructions now point to `palakkaitwani58/researchpulse-ai-trends` (they pointed to the separate, older repository `palakkaitwani58/ResearchPulse`).",
+         "- [ ] Decide what to do with the older public repository `palakkaitwani58/ResearchPulse` (last updated 2 December 2026, without the Phase 1 work): archive it or add a pointer, so reviewers do not find an outdated version.",
+         f"- [ ] ⚠ Dashboard link: on {AVAILABILITY_CHECK_DATE} an anonymous visit to the app URL was still redirected (HTTP 303) to a Streamlit sign-in page (share.streamlit.io/-/auth/app). Check the app's sharing settings so your professor can open it without an account, or remove the link.",
+         "- [x] The one-line UTF-8 fix to `app.py` was committed and merged (commit 7c284b4).", "",
          "## 5. Content you should be comfortable defending",
          "- [ ] The paper states that the only supported improvement is over a below-chance baseline, and that no model beat trend extrapolation.",
          "- [ ] The paper states that STT, EmergeDETR, LSTM, DLinear and TFT were **not** implemented.",
          "- [ ] The paper is labelled a working paper, not peer-reviewed.",
          "- [ ] Known output defect: the run's `README.md` was written in cp1252 (two characters display as �); results files are unaffected.",
-         "- [ ] Known discrepancies in the original README (e.g. 69 vs. 67 duplicate titles; \"executed\" notebooks) — the paper uses the values in the saved result files.", ""]
+         "- [x] README corrected to match the saved results (67 duplicate titles, not 69; only notebook 03 is saved with outputs). `notebooks/observations/01.md` still says 69 duplicate titles and was not changed.", ""]
     path.write_text("\n".join(L) + "\n", encoding="utf-8")
 
 
