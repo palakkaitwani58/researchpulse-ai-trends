@@ -1,0 +1,4099 @@
+{
+ "access_date": {
+  "value": "2026-12-01",
+  "source": "data/raw/collection_log.json",
+  "locator": "access_date_utc",
+  "derived": null
+ },
+ "pop_total": {
+  "value": 851101,
+  "source": "data/raw/collection_log.json",
+  "locator": "sum of per_year.*.population",
+  "derived": "sum over 2013-2025"
+ },
+ "pop_2013": {
+  "value": 31272,
+  "source": "data/raw/collection_log.json",
+  "locator": "per_year.2013.population",
+  "derived": null
+ },
+ "pop_2025": {
+  "value": 152661,
+  "source": "data/raw/collection_log.json",
+  "locator": "per_year.2025.population",
+  "derived": null
+ },
+ "retrieved": {
+  "value": 42556,
+  "source": "data/raw/collection_log.json",
+  "locator": "total_retrieved",
+  "derived": null
+ },
+ "sample_fraction": {
+  "value": 0.05,
+  "source": "data/raw/collection_log.json",
+  "locator": "sample_fraction",
+  "derived": null
+ },
+ "clean_raw_records": {
+  "value": 42556,
+  "source": "results/tables/cleaning_log.json",
+  "locator": "raw_records",
+  "derived": null
+ },
+ "clean_missing_title": {
+  "value": 3,
+  "source": "results/tables/cleaning_log.json",
+  "locator": "missing_title",
+  "derived": null
+ },
+ "clean_boilerplate_abstract": {
+  "value": 1,
+  "source": "results/tables/cleaning_log.json",
+  "locator": "boilerplate_abstract",
+  "derived": null
+ },
+ "clean_abstract_too_short": {
+  "value": 421,
+  "source": "results/tables/cleaning_log.json",
+  "locator": "abstract_too_short",
+  "derived": null
+ },
+ "clean_abstract_too_long": {
+  "value": 13,
+  "source": "results/tables/cleaning_log.json",
+  "locator": "abstract_too_long",
+  "derived": null
+ },
+ "clean_duplicate_title": {
+  "value": 67,
+  "source": "results/tables/cleaning_log.json",
+  "locator": "duplicate_title",
+  "derived": null
+ },
+ "clean_clean_records": {
+  "value": 42051,
+  "source": "results/tables/cleaning_log.json",
+  "locator": "clean_records",
+  "derived": null
+ },
+ "missing_doi_pct": {
+  "value": 8.19,
+  "source": "results/tables/eda_missingness.json",
+  "locator": "missing_doi_pct",
+  "derived": null
+ },
+ "jan1_pct": {
+  "value": 17.78,
+  "source": "results/tables/eda_missingness.json",
+  "locator": "jan1_date_pct",
+  "derived": null
+ },
+ "ksweep_npmi_20": {
+  "value": 0.20011833518815103,
+  "source": "results/tables/k_sweep.csv",
+  "locator": "k=20, column npmi",
+  "derived": null
+ },
+ "ksweep_sil_20": {
+  "value": 0.10658673197031021,
+  "source": "results/tables/k_sweep.csv",
+  "locator": "k=20, column silhouette",
+  "derived": null
+ },
+ "ksweep_npmi_30": {
+  "value": 0.18417713478942738,
+  "source": "results/tables/k_sweep.csv",
+  "locator": "k=30, column npmi",
+  "derived": null
+ },
+ "ksweep_sil_30": {
+  "value": 0.09823912382125854,
+  "source": "results/tables/k_sweep.csv",
+  "locator": "k=30, column silhouette",
+  "derived": null
+ },
+ "ksweep_npmi_40": {
+  "value": 0.19836661203638337,
+  "source": "results/tables/k_sweep.csv",
+  "locator": "k=40, column npmi",
+  "derived": null
+ },
+ "ksweep_sil_40": {
+  "value": 0.08648361265659332,
+  "source": "results/tables/k_sweep.csv",
+  "locator": "k=40, column silhouette",
+  "derived": null
+ },
+ "ksweep_npmi_60": {
+  "value": 0.20792164584653086,
+  "source": "results/tables/k_sweep.csv",
+  "locator": "k=60, column npmi",
+  "derived": null
+ },
+ "ksweep_sil_60": {
+  "value": 0.08066859096288681,
+  "source": "results/tables/k_sweep.csv",
+  "locator": "k=60, column silhouette",
+  "derived": null
+ },
+ "ksweep_npmi_80": {
+  "value": 0.14106752870045894,
+  "source": "results/tables/k_sweep.csv",
+  "locator": "k=80, column npmi",
+  "derived": null
+ },
+ "ksweep_sil_80": {
+  "value": 0.08280282467603683,
+  "source": "results/tables/k_sweep.csv",
+  "locator": "k=80, column silhouette",
+  "derived": null
+ },
+ "h1_embedding_npmi": {
+  "value": 0.20792164584653086,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=embedding, column npmi",
+  "derived": null
+ },
+ "h1_embedding_nmi_vs_openalex": {
+  "value": 0.6653314754839161,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=embedding, column nmi_vs_openalex",
+  "derived": null
+ },
+ "h1_embedding_ari_vs_openalex": {
+  "value": 0.4137229125375594,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=embedding, column ari_vs_openalex",
+  "derived": null
+ },
+ "h1_embedding_stability_ari": {
+  "value": 0.6221163550606194,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=embedding, column stability_ari",
+  "derived": null
+ },
+ "h1_lsa_npmi": {
+  "value": 0.20732928618140883,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=lsa, column npmi",
+  "derived": null
+ },
+ "h1_lsa_nmi_vs_openalex": {
+  "value": 0.5770931117671724,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=lsa, column nmi_vs_openalex",
+  "derived": null
+ },
+ "h1_lsa_ari_vs_openalex": {
+  "value": 0.3364545117441445,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=lsa, column ari_vs_openalex",
+  "derived": null
+ },
+ "h1_lsa_stability_ari": {
+  "value": 0.7105643150555397,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=lsa, column stability_ari",
+  "derived": null
+ },
+ "h1_tfidf_npmi": {
+  "value": 0.1951649999291417,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=tfidf, column npmi",
+  "derived": null
+ },
+ "h1_tfidf_nmi_vs_openalex": {
+  "value": 0.5629397228072296,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=tfidf, column nmi_vs_openalex",
+  "derived": null
+ },
+ "h1_tfidf_ari_vs_openalex": {
+  "value": 0.27967688563440735,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=tfidf, column ari_vs_openalex",
+  "derived": null
+ },
+ "h1_tfidf_stability_ari": {
+  "value": 0.3596512985792999,
+  "source": "results/tables/cluster_method_comparison.csv",
+  "locator": "method=tfidf, column stability_ari",
+  "derived": null
+ },
+ "topic_size_min": {
+  "value": 99,
+  "source": "results/dashboard/topics.json",
+  "locator": "min of n_papers over 60 topics",
+  "derived": null
+ },
+ "topic_size_max": {
+  "value": 1982,
+  "source": "results/dashboard/topics.json",
+  "locator": "max of n_papers over 60 topics",
+  "derived": null
+ },
+ "fit_papers": {
+  "value": 19925,
+  "source": "results/dashboard/topics.json",
+  "locator": "sum of n_papers_fit_period",
+  "derived": "papers published <= 2021"
+ },
+ "jaccard_min": {
+  "value": 0.11,
+  "source": "results/dashboard/topics.json",
+  "locator": "min stability_jaccard",
+  "derived": null
+ },
+ "jaccard_max": {
+  "value": 0.972,
+  "source": "results/dashboard/topics.json",
+  "locator": "max stability_jaccard",
+  "derived": null
+ },
+ "jaccard_mean": {
+  "value": 0.6758099641821136,
+  "source": "results/tables/final_topic_model.json",
+  "locator": "mean_stability_jaccard",
+  "derived": null
+ },
+ "ty_median": {
+  "value": 39.0,
+  "source": "results/dashboard/topic_counts.csv",
+  "locator": "median over all 780 topic-year cells",
+  "derived": null
+ },
+ "ty_lt10_pct": {
+  "value": 5.641025641025641,
+  "source": "results/dashboard/topic_counts.csv",
+  "locator": "share of topic-year cells with count < 10",
+  "derived": "x100"
+ },
+ "llm_2021": {
+  "value": 0.13815971262779772,
+  "source": "results/tables/terminology_by_year.csv",
+  "locator": "year=2021, 'large language model'",
+  "derived": null
+ },
+ "llm_2025": {
+  "value": 19.330953325399975,
+  "source": "results/tables/terminology_by_year.csv",
+  "locator": "year=2025, 'large language model'",
+  "derived": null
+ },
+ "noise_share": {
+  "value": 0.6144952232122703,
+  "source": "results/tables/sampling_noise.json",
+  "locator": "noise_share_of_target_var",
+  "derived": null
+ },
+ "run_start": {
+  "value": "2026-12-12T11:24:22+00:00",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/run_manifest.json",
+  "locator": "started_utc",
+  "derived": null
+ },
+ "run_end": {
+  "value": "2026-12-12T11:41:31+00:00",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/run_manifest.json",
+  "locator": "finished_utc",
+  "derived": null
+ },
+ "protocol_version": {
+  "value": "v3",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/run_manifest.json",
+  "locator": "protocol_version",
+  "derived": null
+ },
+ "protocol_sha": {
+  "value": "84a2dd13f872a21e105299d09418618b281d90337c752b7246953745f1709204",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/run_manifest.json",
+  "locator": "protocol_sha256",
+  "derived": null
+ },
+ "run_status": {
+  "value": "completed",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/run_manifest.json",
+  "locator": "status",
+  "derived": null
+ },
+ "sklearn_version": {
+  "value": "1.10.0",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/run_manifest.json",
+  "locator": "environment.packages.scikit-learn",
+  "derived": null
+ },
+ "python_version": {
+  "value": "3.13.5",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/run_manifest.json",
+  "locator": "environment.python",
+  "derived": null
+ },
+ "repo_changes": {
+  "value": 0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/run_manifest.json",
+  "locator": "repository_changes_outside_run_dir (added+removed+changed)",
+  "derived": null
+ },
+ "tests_passed": {
+  "value": 78,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/test_log.txt",
+  "locator": "pytest summary line",
+  "derived": null
+ },
+ "q75_min": {
+  "value": 0.07205535430483712,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/positive_growth_report.csv",
+  "locator": "min of q75_g over origins 2015-2024",
+  "derived": null
+ },
+ "q75_min_year": {
+  "value": 2023,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/positive_growth_report.csv",
+  "locator": "origin of min q75_g",
+  "derived": null
+ },
+ "pos_growth_binding": {
+  "value": false,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/positive_growth_report.csv",
+  "locator": "any(positive_growth_changes_labels)",
+  "derived": null
+ },
+ "C1_delta": {
+  "value": 0.16666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column delta",
+  "derived": null
+ },
+ "C1_ci_low_unadjusted": {
+  "value": -0.06666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column ci_low_unadjusted",
+  "derived": null
+ },
+ "C1_ci_high_unadjusted": {
+  "value": 0.3833333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column ci_high_unadjusted",
+  "derived": null
+ },
+ "C1_p_raw": {
+  "value": 0.16928307169283072,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column p_raw",
+  "derived": null
+ },
+ "C1_p_holm": {
+  "value": 0.5171482851714828,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column p_holm",
+  "derived": null
+ },
+ "C1_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column W",
+  "derived": null
+ },
+ "C1_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column L",
+  "derived": null
+ },
+ "C1_outcome": {
+  "value": "robust_not_significant_A",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column outcome",
+  "derived": null
+ },
+ "C1_diff_2021": {
+  "value": 0.06666666666666665,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column diff_2021",
+  "derived": null
+ },
+ "C1_diff_2022": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column diff_2022",
+  "derived": null
+ },
+ "C1_diff_2023": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column diff_2023",
+  "derived": null
+ },
+ "C1_diff_2024": {
+  "value": 0.06666666666666665,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C1, column diff_2024",
+  "derived": null
+ },
+ "C2_delta": {
+  "value": 0.18333333333333332,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column delta",
+  "derived": null
+ },
+ "C2_ci_low_unadjusted": {
+  "value": -0.03333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column ci_low_unadjusted",
+  "derived": null
+ },
+ "C2_ci_high_unadjusted": {
+  "value": 0.3833333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column ci_high_unadjusted",
+  "derived": null
+ },
+ "C2_p_raw": {
+  "value": 0.09809019098090191,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column p_raw",
+  "derived": null
+ },
+ "C2_p_holm": {
+  "value": 0.4904509549045095,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column p_holm",
+  "derived": null
+ },
+ "C2_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column W",
+  "derived": null
+ },
+ "C2_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column L",
+  "derived": null
+ },
+ "C2_outcome": {
+  "value": "robust_not_significant_A",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column outcome",
+  "derived": null
+ },
+ "C2_diff_2021": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column diff_2021",
+  "derived": null
+ },
+ "C2_diff_2022": {
+  "value": 0.06666666666666665,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column diff_2022",
+  "derived": null
+ },
+ "C2_diff_2023": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column diff_2023",
+  "derived": null
+ },
+ "C2_diff_2024": {
+  "value": 0.1333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C2, column diff_2024",
+  "derived": null
+ },
+ "C3_delta": {
+  "value": 0.08333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column delta",
+  "derived": null
+ },
+ "C3_ci_low_unadjusted": {
+  "value": -0.13333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column ci_low_unadjusted",
+  "derived": null
+ },
+ "C3_ci_high_unadjusted": {
+  "value": 0.3,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column ci_high_unadjusted",
+  "derived": null
+ },
+ "C3_p_raw": {
+  "value": 0.48335166483351666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column p_raw",
+  "derived": null
+ },
+ "C3_p_holm": {
+  "value": 0.9667033296670333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column p_holm",
+  "derived": null
+ },
+ "C3_W": {
+  "value": 2.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column W",
+  "derived": null
+ },
+ "C3_L": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column L",
+  "derived": null
+ },
+ "C3_outcome": {
+  "value": "no_supported_difference",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column outcome",
+  "derived": null
+ },
+ "C3_diff_2021": {
+  "value": 0.13333333333333336,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column diff_2021",
+  "derived": null
+ },
+ "C3_diff_2022": {
+  "value": -0.06666666666666665,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column diff_2022",
+  "derived": null
+ },
+ "C3_diff_2023": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column diff_2023",
+  "derived": null
+ },
+ "C3_diff_2024": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C3, column diff_2024",
+  "derived": null
+ },
+ "C4_delta": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column delta",
+  "derived": null
+ },
+ "C4_ci_low_unadjusted": {
+  "value": 0.08333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column ci_low_unadjusted",
+  "derived": null
+ },
+ "C4_ci_high_unadjusted": {
+  "value": 0.45,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column ci_high_unadjusted",
+  "derived": null
+ },
+ "C4_p_raw": {
+  "value": 0.007499250074992501,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column p_raw",
+  "derived": null
+ },
+ "C4_p_holm": {
+  "value": 0.059994000599940006,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column p_holm",
+  "derived": null
+ },
+ "C4_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column W",
+  "derived": null
+ },
+ "C4_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column L",
+  "derived": null
+ },
+ "C4_outcome": {
+  "value": "robust_not_significant_A",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column outcome",
+  "derived": null
+ },
+ "C4_diff_2021": {
+  "value": 0.19999999999999998,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column diff_2021",
+  "derived": null
+ },
+ "C4_diff_2022": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column diff_2022",
+  "derived": null
+ },
+ "C4_diff_2023": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column diff_2023",
+  "derived": null
+ },
+ "C4_diff_2024": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C4, column diff_2024",
+  "derived": null
+ },
+ "C5_delta": {
+  "value": 0.2833333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column delta",
+  "derived": null
+ },
+ "C5_ci_low_unadjusted": {
+  "value": 0.11666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column ci_low_unadjusted",
+  "derived": null
+ },
+ "C5_ci_high_unadjusted": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column ci_high_unadjusted",
+  "derived": null
+ },
+ "C5_p_raw": {
+  "value": 0.0024997500249975004,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column p_raw",
+  "derived": null
+ },
+ "C5_p_holm": {
+  "value": 0.022497750224977502,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column p_holm",
+  "derived": null
+ },
+ "C5_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column W",
+  "derived": null
+ },
+ "C5_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column L",
+  "derived": null
+ },
+ "C5_outcome": {
+  "value": "supported_improvement_A",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column outcome",
+  "derived": null
+ },
+ "C5_diff_2021": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column diff_2021",
+  "derived": null
+ },
+ "C5_diff_2022": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column diff_2022",
+  "derived": null
+ },
+ "C5_diff_2023": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column diff_2023",
+  "derived": null
+ },
+ "C5_diff_2024": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C5, column diff_2024",
+  "derived": null
+ },
+ "C6_delta": {
+  "value": 0.18333333333333332,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column delta",
+  "derived": null
+ },
+ "C6_ci_low_unadjusted": {
+  "value": 0.016666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column ci_low_unadjusted",
+  "derived": null
+ },
+ "C6_ci_high_unadjusted": {
+  "value": 0.35,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column ci_high_unadjusted",
+  "derived": null
+ },
+ "C6_p_raw": {
+  "value": 0.041995800419958006,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column p_raw",
+  "derived": null
+ },
+ "C6_p_holm": {
+  "value": 0.29397060293970606,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column p_holm",
+  "derived": null
+ },
+ "C6_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column W",
+  "derived": null
+ },
+ "C6_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column L",
+  "derived": null
+ },
+ "C6_outcome": {
+  "value": "robust_not_significant_A",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column outcome",
+  "derived": null
+ },
+ "C6_diff_2021": {
+  "value": 0.2666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column diff_2021",
+  "derived": null
+ },
+ "C6_diff_2022": {
+  "value": 0.13333333333333336,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column diff_2022",
+  "derived": null
+ },
+ "C6_diff_2023": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column diff_2023",
+  "derived": null
+ },
+ "C6_diff_2024": {
+  "value": 0.13333333333333336,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C6, column diff_2024",
+  "derived": null
+ },
+ "C7_delta": {
+  "value": -0.05,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column delta",
+  "derived": null
+ },
+ "C7_ci_low_unadjusted": {
+  "value": -0.11666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column ci_low_unadjusted",
+  "derived": null
+ },
+ "C7_ci_high_unadjusted": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column ci_high_unadjusted",
+  "derived": null
+ },
+ "C7_p_raw": {
+  "value": 0.1292870712928707,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column p_raw",
+  "derived": null
+ },
+ "C7_p_holm": {
+  "value": 0.5171482851714828,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column p_holm",
+  "derived": null
+ },
+ "C7_W": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column W",
+  "derived": null
+ },
+ "C7_L": {
+  "value": 2.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column L",
+  "derived": null
+ },
+ "C7_outcome": {
+  "value": "no_supported_difference",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column outcome",
+  "derived": null
+ },
+ "C7_diff_2021": {
+  "value": -0.13333333333333336,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column diff_2021",
+  "derived": null
+ },
+ "C7_diff_2022": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column diff_2022",
+  "derived": null
+ },
+ "C7_diff_2023": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column diff_2023",
+  "derived": null
+ },
+ "C7_diff_2024": {
+  "value": -0.06666666666666665,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C7, column diff_2024",
+  "derived": null
+ },
+ "C8_delta": {
+  "value": -0.016666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column delta",
+  "derived": null
+ },
+ "C8_ci_low_unadjusted": {
+  "value": -0.08333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column ci_low_unadjusted",
+  "derived": null
+ },
+ "C8_ci_high_unadjusted": {
+  "value": 0.05,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column ci_high_unadjusted",
+  "derived": null
+ },
+ "C8_p_raw": {
+  "value": 0.8216178382161784,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column p_raw",
+  "derived": null
+ },
+ "C8_p_holm": {
+  "value": 0.9667033296670333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column p_holm",
+  "derived": null
+ },
+ "C8_W": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column W",
+  "derived": null
+ },
+ "C8_L": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column L",
+  "derived": null
+ },
+ "C8_outcome": {
+  "value": "no_supported_difference",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column outcome",
+  "derived": null
+ },
+ "C8_diff_2021": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column diff_2021",
+  "derived": null
+ },
+ "C8_diff_2022": {
+  "value": -0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column diff_2022",
+  "derived": null
+ },
+ "C8_diff_2023": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column diff_2023",
+  "derived": null
+ },
+ "C8_diff_2024": {
+  "value": 0.1333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C8, column diff_2024",
+  "derived": null
+ },
+ "C9_delta": {
+  "value": -0.08333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column delta",
+  "derived": null
+ },
+ "C9_ci_low_unadjusted": {
+  "value": -0.16666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column ci_low_unadjusted",
+  "derived": null
+ },
+ "C9_ci_high_unadjusted": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column ci_high_unadjusted",
+  "derived": null
+ },
+ "C9_p_raw": {
+  "value": 0.07549245075492451,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column p_raw",
+  "derived": null
+ },
+ "C9_p_holm": {
+  "value": 0.4529547045295471,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column p_holm",
+  "derived": null
+ },
+ "C9_W": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column W",
+  "derived": null
+ },
+ "C9_L": {
+  "value": 3.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column L",
+  "derived": null
+ },
+ "C9_outcome": {
+  "value": "no_supported_difference",
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column outcome",
+  "derived": null
+ },
+ "C9_diff_2021": {
+  "value": -0.19999999999999996,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column diff_2021",
+  "derived": null
+ },
+ "C9_diff_2022": {
+  "value": -0.1333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column diff_2022",
+  "derived": null
+ },
+ "C9_diff_2023": {
+  "value": -0.06666666666666665,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column diff_2023",
+  "derived": null
+ },
+ "C9_diff_2024": {
+  "value": 0.06666666666666671,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/comparisons.csv",
+  "locator": "comparison=C9, column diff_2024",
+  "derived": null
+ },
+ "agg_Majority_thr_recall_mean": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Majority, column thr_recall_mean",
+  "derived": null
+ },
+ "agg_Majority_thr_f1_mean": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Majority, column thr_f1_mean",
+  "derived": null
+ },
+ "agg_Majority_thr_accuracy_mean": {
+  "value": 0.75,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Majority, column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_Persistence_P@5_mean": {
+  "value": 0.1,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column P@5_mean",
+  "derived": null
+ },
+ "agg_Persistence_P@10_mean": {
+  "value": 0.15000000000000002,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column P@10_mean",
+  "derived": null
+ },
+ "agg_Persistence_P@15_mean": {
+  "value": 0.18333333333333335,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column P@15_mean",
+  "derived": null
+ },
+ "agg_Persistence_P@15_std": {
+  "value": 0.1,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column P@15_std",
+  "derived": null
+ },
+ "agg_Persistence_P@15_min": {
+  "value": 0.06666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column P@15_min",
+  "derived": null
+ },
+ "agg_Persistence_P@15_max": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column P@15_max",
+  "derived": null
+ },
+ "agg_Persistence_NDCG@15_mean": {
+  "value": 0.1797470237394887,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_Persistence_roc_auc_mean": {
+  "value": 0.3644444444444444,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column roc_auc_mean",
+  "derived": null
+ },
+ "agg_Persistence_spearman_g_mean": {
+  "value": -0.2496286145240874,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column spearman_g_mean",
+  "derived": null
+ },
+ "agg_Persistence_top15_accuracy_mean": {
+  "value": 0.5916666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_Persistence_thr_precision_mean": {
+  "value": 0.25,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column thr_precision_mean",
+  "derived": null
+ },
+ "agg_Persistence_thr_recall_mean": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column thr_recall_mean",
+  "derived": null
+ },
+ "agg_Persistence_thr_f1_mean": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column thr_f1_mean",
+  "derived": null
+ },
+ "agg_Persistence_thr_accuracy_mean": {
+  "value": 0.25,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Persistence, column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_Trend3_P@5_mean": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column P@5_mean",
+  "derived": null
+ },
+ "agg_Trend3_P@10_mean": {
+  "value": 0.275,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column P@10_mean",
+  "derived": null
+ },
+ "agg_Trend3_P@15_mean": {
+  "value": 0.2833333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column P@15_mean",
+  "derived": null
+ },
+ "agg_Trend3_P@15_std": {
+  "value": 0.08388704928078612,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column P@15_std",
+  "derived": null
+ },
+ "agg_Trend3_P@15_min": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column P@15_min",
+  "derived": null
+ },
+ "agg_Trend3_P@15_max": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column P@15_max",
+  "derived": null
+ },
+ "agg_Trend3_NDCG@15_mean": {
+  "value": 0.3092263848746684,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_Trend3_roc_auc_mean": {
+  "value": 0.5011111111111112,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column roc_auc_mean",
+  "derived": null
+ },
+ "agg_Trend3_spearman_g_mean": {
+  "value": 0.07621658829240018,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column spearman_g_mean",
+  "derived": null
+ },
+ "agg_Trend3_top15_accuracy_mean": {
+  "value": 0.6416666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_Trend3_thr_precision_mean": {
+  "value": 0.23993708897786445,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column thr_precision_mean",
+  "derived": null
+ },
+ "agg_Trend3_thr_recall_mean": {
+  "value": 0.7166666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column thr_recall_mean",
+  "derived": null
+ },
+ "agg_Trend3_thr_f1_mean": {
+  "value": 0.3457102132558522,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column thr_f1_mean",
+  "derived": null
+ },
+ "agg_Trend3_thr_accuracy_mean": {
+  "value": 0.35416666666666663,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Trend3, column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_CountRank_P@5_mean": {
+  "value": 0.25,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column P@5_mean",
+  "derived": null
+ },
+ "agg_CountRank_P@10_mean": {
+  "value": 0.35,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column P@10_mean",
+  "derived": null
+ },
+ "agg_CountRank_P@15_mean": {
+  "value": 0.25,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column P@15_mean",
+  "derived": null
+ },
+ "agg_CountRank_P@15_std": {
+  "value": 0.06382847385042252,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column P@15_std",
+  "derived": null
+ },
+ "agg_CountRank_P@15_min": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column P@15_min",
+  "derived": null
+ },
+ "agg_CountRank_P@15_max": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column P@15_max",
+  "derived": null
+ },
+ "agg_CountRank_NDCG@15_mean": {
+  "value": 0.2812317059436438,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_CountRank_roc_auc_mean": {
+  "value": 0.4355555555555556,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column roc_auc_mean",
+  "derived": null
+ },
+ "agg_CountRank_spearman_g_mean": {
+  "value": 0.0649364929554294,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column spearman_g_mean",
+  "derived": null
+ },
+ "agg_CountRank_top15_accuracy_mean": {
+  "value": 0.625,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_CountRank_thr_precision_mean": {
+  "value": 0.2468220338983051,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column thr_precision_mean",
+  "derived": null
+ },
+ "agg_CountRank_thr_recall_mean": {
+  "value": 0.9833333333333334,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column thr_recall_mean",
+  "derived": null
+ },
+ "agg_CountRank_thr_f1_mean": {
+  "value": 0.3945945945945946,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column thr_f1_mean",
+  "derived": null
+ },
+ "agg_CountRank_thr_accuracy_mean": {
+  "value": 0.24583333333333335,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=CountRank, column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_P@5_mean": {
+  "value": 0.44999999999999996,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column P@5_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_P@10_mean": {
+  "value": 0.35,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column P@10_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_P@15_mean": {
+  "value": 0.2833333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column P@15_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_P@15_std": {
+  "value": 0.08388704928078612,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column P@15_std",
+  "derived": null
+ },
+ "agg_EmergenceScore_P@15_min": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column P@15_min",
+  "derived": null
+ },
+ "agg_EmergenceScore_P@15_max": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column P@15_max",
+  "derived": null
+ },
+ "agg_EmergenceScore_NDCG@15_mean": {
+  "value": 0.33552354451775734,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_roc_auc_mean": {
+  "value": 0.4985185185185185,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column roc_auc_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_spearman_g_mean": {
+  "value": 0.12196758695187693,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column spearman_g_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_top15_accuracy_mean": {
+  "value": 0.6416666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_thr_precision_mean": {
+  "value": 0.22373019571295436,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column thr_precision_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_thr_recall_mean": {
+  "value": 0.7000000000000001,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column thr_recall_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_thr_f1_mean": {
+  "value": 0.3331281731966663,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column thr_f1_mean",
+  "derived": null
+ },
+ "agg_EmergenceScore_thr_accuracy_mean": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=EmergenceScore, column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_P@5_mean": {
+  "value": 0.35,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column P@5_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_P@10_mean": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column P@10_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_P@15_mean": {
+  "value": 0.35,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column P@15_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_P@15_std": {
+  "value": 0.1,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column P@15_std",
+  "derived": null
+ },
+ "agg_ES_share_change_P@15_min": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column P@15_min",
+  "derived": null
+ },
+ "agg_ES_share_change_P@15_max": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column P@15_max",
+  "derived": null
+ },
+ "agg_ES_share_change_NDCG@15_mean": {
+  "value": 0.3738971206487719,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_roc_auc_mean": {
+  "value": 0.53,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column roc_auc_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_spearman_g_mean": {
+  "value": 0.21350645801805723,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column spearman_g_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_top15_accuracy_mean": {
+  "value": 0.6749999999999999,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_thr_precision_mean": {
+  "value": 0.2626187371950084,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column thr_precision_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_thr_recall_mean": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column thr_recall_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_thr_f1_mean": {
+  "value": 0.3320229592551458,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column thr_f1_mean",
+  "derived": null
+ },
+ "agg_ES_share_change_thr_accuracy_mean": {
+  "value": 0.48750000000000004,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=ES_share_change, column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_LR[T]_P@5_mean": {
+  "value": 0.65,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column P@5_mean",
+  "derived": null
+ },
+ "agg_LR[T]_P@10_mean": {
+  "value": 0.5,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column P@10_mean",
+  "derived": null
+ },
+ "agg_LR[T]_P@15_mean": {
+  "value": 0.5,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column P@15_mean",
+  "derived": null
+ },
+ "agg_LR[T]_P@15_std": {
+  "value": 0.03849001794597505,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column P@15_std",
+  "derived": null
+ },
+ "agg_LR[T]_P@15_min": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column P@15_min",
+  "derived": null
+ },
+ "agg_LR[T]_P@15_max": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column P@15_max",
+  "derived": null
+ },
+ "agg_LR[T]_NDCG@15_mean": {
+  "value": 0.5669827365259599,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_LR[T]_roc_auc_mean": {
+  "value": 0.6992592592592592,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_LR[T]_spearman_g_mean": {
+  "value": 0.32681766090813325,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_LR[T]_top15_accuracy_mean": {
+  "value": 0.75,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_LR[T]_thr_precision_mean": {
+  "value": 0.4163299935358759,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_LR[T]_thr_recall_mean": {
+  "value": 0.7,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_LR[T]_thr_f1_mean": {
+  "value": 0.5126779454943378,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_LR[T]_thr_accuracy_mean": {
+  "value": 0.6666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[T], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_RF[T]_P@5_mean": {
+  "value": 0.5,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column P@5_mean",
+  "derived": null
+ },
+ "agg_RF[T]_P@10_mean": {
+  "value": 0.475,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column P@10_mean",
+  "derived": null
+ },
+ "agg_RF[T]_P@15_mean": {
+  "value": 0.48333333333333334,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column P@15_mean",
+  "derived": null
+ },
+ "agg_RF[T]_P@15_std": {
+  "value": 0.06382847385042249,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column P@15_std",
+  "derived": null
+ },
+ "agg_RF[T]_P@15_min": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column P@15_min",
+  "derived": null
+ },
+ "agg_RF[T]_P@15_max": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column P@15_max",
+  "derived": null
+ },
+ "agg_RF[T]_NDCG@15_mean": {
+  "value": 0.5340871982793396,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_RF[T]_roc_auc_mean": {
+  "value": 0.6681481481481482,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_RF[T]_spearman_g_mean": {
+  "value": 0.24464188439570927,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_RF[T]_top15_accuracy_mean": {
+  "value": 0.7416666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_RF[T]_thr_precision_mean": {
+  "value": 0.40395482169475977,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_RF[T]_thr_recall_mean": {
+  "value": 0.5833333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_RF[T]_thr_f1_mean": {
+  "value": 0.4732755602240896,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_RF[T]_thr_accuracy_mean": {
+  "value": 0.6749999999999999,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[T], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_P@5_mean": {
+  "value": 0.5,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column P@5_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_P@10_mean": {
+  "value": 0.475,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column P@10_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_P@15_mean": {
+  "value": 0.44999999999999996,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column P@15_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_P@15_std": {
+  "value": 0.13743685418725535,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column P@15_std",
+  "derived": null
+ },
+ "agg_HGB[T]_P@15_min": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column P@15_min",
+  "derived": null
+ },
+ "agg_HGB[T]_P@15_max": {
+  "value": 0.6,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column P@15_max",
+  "derived": null
+ },
+ "agg_HGB[T]_NDCG@15_mean": {
+  "value": 0.49895333170525,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_roc_auc_mean": {
+  "value": 0.6662962962962963,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_spearman_g_mean": {
+  "value": 0.2338281533001671,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_top15_accuracy_mean": {
+  "value": 0.725,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_thr_precision_mean": {
+  "value": 0.32646520146520147,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_thr_recall_mean": {
+  "value": 0.7333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_thr_f1_mean": {
+  "value": 0.44961240310077516,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_HGB[T]_thr_accuracy_mean": {
+  "value": 0.55,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[T], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_P@5_mean": {
+  "value": 0.6,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column P@5_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_P@10_mean": {
+  "value": 0.525,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column P@10_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_P@15_mean": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column P@15_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_P@15_std": {
+  "value": 0.07698003589195007,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column P@15_std",
+  "derived": null
+ },
+ "agg_Ridge[T]_P@15_min": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column P@15_min",
+  "derived": null
+ },
+ "agg_Ridge[T]_P@15_max": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column P@15_max",
+  "derived": null
+ },
+ "agg_Ridge[T]_NDCG@15_mean": {
+  "value": 0.5306561371890206,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_roc_auc_mean": {
+  "value": 0.7085185185185185,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_spearman_g_mean": {
+  "value": 0.38834965241261465,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_top15_accuracy_mean": {
+  "value": 0.7333333333333334,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_thr_precision_mean": {
+  "value": 0.3895622981094477,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_thr_recall_mean": {
+  "value": 0.6333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_thr_f1_mean": {
+  "value": 0.4773521655411062,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_thr_accuracy_mean": {
+  "value": 0.6625,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_Ridge[T]_pooled_mae": {
+  "value": 0.18029413571916214,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column pooled_mae",
+  "derived": null
+ },
+ "agg_Ridge[T]_pooled_rmse": {
+  "value": 0.23926144810313366,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column pooled_rmse",
+  "derived": null
+ },
+ "agg_Ridge[T]_pooled_r2": {
+  "value": 0.08909673662204964,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[T], column pooled_r2",
+  "derived": null
+ },
+ "agg_RFReg[T]_P@5_mean": {
+  "value": 0.65,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column P@5_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_P@10_mean": {
+  "value": 0.5,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column P@10_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_P@15_mean": {
+  "value": 0.5,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column P@15_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_P@15_std": {
+  "value": 0.06666666666666664,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column P@15_std",
+  "derived": null
+ },
+ "agg_RFReg[T]_P@15_min": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column P@15_min",
+  "derived": null
+ },
+ "agg_RFReg[T]_P@15_max": {
+  "value": 0.6,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column P@15_max",
+  "derived": null
+ },
+ "agg_RFReg[T]_NDCG@15_mean": {
+  "value": 0.5603625800585501,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_roc_auc_mean": {
+  "value": 0.6937037037037037,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_spearman_g_mean": {
+  "value": 0.3409745780277135,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_top15_accuracy_mean": {
+  "value": 0.75,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_thr_precision_mean": {
+  "value": 0.5200757575757575,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_thr_recall_mean": {
+  "value": 0.3666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_thr_f1_mean": {
+  "value": 0.38024825032168974,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_thr_accuracy_mean": {
+  "value": 0.6916666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_RFReg[T]_pooled_mae": {
+  "value": 0.17858424790945407,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column pooled_mae",
+  "derived": null
+ },
+ "agg_RFReg[T]_pooled_rmse": {
+  "value": 0.23932306138268009,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column pooled_rmse",
+  "derived": null
+ },
+ "agg_RFReg[T]_pooled_r2": {
+  "value": 0.08862753471603535,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[T], column pooled_r2",
+  "derived": null
+ },
+ "agg_HGBReg[T]_P@5_mean": {
+  "value": 0.55,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column P@5_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_P@10_mean": {
+  "value": 0.425,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column P@10_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_P@15_mean": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column P@15_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_P@15_std": {
+  "value": 0.21081851067789192,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column P@15_std",
+  "derived": null
+ },
+ "agg_HGBReg[T]_P@15_min": {
+  "value": 0.13333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column P@15_min",
+  "derived": null
+ },
+ "agg_HGBReg[T]_P@15_max": {
+  "value": 0.6,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column P@15_max",
+  "derived": null
+ },
+ "agg_HGBReg[T]_NDCG@15_mean": {
+  "value": 0.48679039377987343,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_roc_auc_mean": {
+  "value": 0.6659259259259259,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_spearman_g_mean": {
+  "value": 0.32824944086775987,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_top15_accuracy_mean": {
+  "value": 0.7,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_thr_precision_mean": {
+  "value": 0.3614975182863114,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_thr_recall_mean": {
+  "value": 0.5666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_thr_f1_mean": {
+  "value": 0.43114613880742914,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_thr_accuracy_mean": {
+  "value": 0.6333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_HGBReg[T]_pooled_mae": {
+  "value": 0.17804910831888734,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column pooled_mae",
+  "derived": null
+ },
+ "agg_HGBReg[T]_pooled_rmse": {
+  "value": 0.24174611230057091,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column pooled_rmse",
+  "derived": null
+ },
+ "agg_HGBReg[T]_pooled_r2": {
+  "value": 0.07007954385066806,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[T], column pooled_r2",
+  "derived": null
+ },
+ "agg_LR[TS]_P@5_mean": {
+  "value": 0.7,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column P@5_mean",
+  "derived": null
+ },
+ "agg_LR[TS]_P@10_mean": {
+  "value": 0.525,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column P@10_mean",
+  "derived": null
+ },
+ "agg_LR[TS]_P@15_mean": {
+  "value": 0.44999999999999996,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column P@15_mean",
+  "derived": null
+ },
+ "agg_LR[TS]_P@15_std": {
+  "value": 0.0838870492807861,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column P@15_std",
+  "derived": null
+ },
+ "agg_LR[TS]_P@15_min": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column P@15_min",
+  "derived": null
+ },
+ "agg_LR[TS]_P@15_max": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column P@15_max",
+  "derived": null
+ },
+ "agg_LR[TS]_NDCG@15_mean": {
+  "value": 0.5444191326269012,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_LR[TS]_roc_auc_mean": {
+  "value": 0.7003703703703703,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_LR[TS]_spearman_g_mean": {
+  "value": 0.3195642752133675,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_LR[TS]_top15_accuracy_mean": {
+  "value": 0.725,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_LR[TS]_thr_precision_mean": {
+  "value": 0.341069921715083,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_LR[TS]_thr_recall_mean": {
+  "value": 0.7333333333333334,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_LR[TS]_thr_f1_mean": {
+  "value": 0.4638543823326432,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_LR[TS]_thr_accuracy_mean": {
+  "value": 0.575,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=LR[TS], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_P@5_mean": {
+  "value": 0.6,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column P@5_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_P@10_mean": {
+  "value": 0.5,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column P@10_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_P@15_mean": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column P@15_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_P@15_std": {
+  "value": 0.09428090415820634,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column P@15_std",
+  "derived": null
+ },
+ "agg_RF[TS]_P@15_min": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column P@15_min",
+  "derived": null
+ },
+ "agg_RF[TS]_P@15_max": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column P@15_max",
+  "derived": null
+ },
+ "agg_RF[TS]_NDCG@15_mean": {
+  "value": 0.5407667880054585,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_roc_auc_mean": {
+  "value": 0.6940740740740741,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_spearman_g_mean": {
+  "value": 0.26791121810195495,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_top15_accuracy_mean": {
+  "value": 0.7333333333333334,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_thr_precision_mean": {
+  "value": 0.35298295454545453,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_thr_recall_mean": {
+  "value": 0.6166666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_thr_f1_mean": {
+  "value": 0.4469638565383246,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_RF[TS]_thr_accuracy_mean": {
+  "value": 0.6208333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RF[TS], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_P@5_mean": {
+  "value": 0.5,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column P@5_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_P@10_mean": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column P@10_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_P@15_mean": {
+  "value": 0.3666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column P@15_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_P@15_std": {
+  "value": 0.11547005383792516,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column P@15_std",
+  "derived": null
+ },
+ "agg_HGB[TS]_P@15_min": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column P@15_min",
+  "derived": null
+ },
+ "agg_HGB[TS]_P@15_max": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column P@15_max",
+  "derived": null
+ },
+ "agg_HGB[TS]_NDCG@15_mean": {
+  "value": 0.45525831583337234,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_roc_auc_mean": {
+  "value": 0.6181481481481481,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_spearman_g_mean": {
+  "value": 0.15176725197136764,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_top15_accuracy_mean": {
+  "value": 0.6833333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_thr_precision_mean": {
+  "value": 0.28902755086932475,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_thr_recall_mean": {
+  "value": 0.9,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_thr_f1_mean": {
+  "value": 0.43723362106264785,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_HGB[TS]_thr_accuracy_mean": {
+  "value": 0.42083333333333334,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGB[TS], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_P@5_mean": {
+  "value": 0.65,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column P@5_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_P@10_mean": {
+  "value": 0.525,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column P@10_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_P@15_mean": {
+  "value": 0.45,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column P@15_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_P@15_std": {
+  "value": 0.1,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column P@15_std",
+  "derived": null
+ },
+ "agg_Ridge[TS]_P@15_min": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column P@15_min",
+  "derived": null
+ },
+ "agg_Ridge[TS]_P@15_max": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column P@15_max",
+  "derived": null
+ },
+ "agg_Ridge[TS]_NDCG@15_mean": {
+  "value": 0.5446583545848134,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_roc_auc_mean": {
+  "value": 0.7155555555555556,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_spearman_g_mean": {
+  "value": 0.38754349778975355,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_top15_accuracy_mean": {
+  "value": 0.725,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_thr_precision_mean": {
+  "value": 0.43855908584169456,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_thr_recall_mean": {
+  "value": 0.6,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_thr_f1_mean": {
+  "value": 0.5013142612629133,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_thr_accuracy_mean": {
+  "value": 0.7,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_Ridge[TS]_pooled_mae": {
+  "value": 0.17705058146396652,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column pooled_mae",
+  "derived": null
+ },
+ "agg_Ridge[TS]_pooled_rmse": {
+  "value": 0.23552665613269555,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column pooled_rmse",
+  "derived": null
+ },
+ "agg_Ridge[TS]_pooled_r2": {
+  "value": 0.11731258089700924,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=Ridge[TS], column pooled_r2",
+  "derived": null
+ },
+ "agg_RFReg[TS]_P@5_mean": {
+  "value": 0.65,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column P@5_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_P@10_mean": {
+  "value": 0.525,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column P@10_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_P@15_mean": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column P@15_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_P@15_std": {
+  "value": 0.05443310539518172,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column P@15_std",
+  "derived": null
+ },
+ "agg_RFReg[TS]_P@15_min": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column P@15_min",
+  "derived": null
+ },
+ "agg_RFReg[TS]_P@15_max": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column P@15_max",
+  "derived": null
+ },
+ "agg_RFReg[TS]_NDCG@15_mean": {
+  "value": 0.5434169021319794,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_roc_auc_mean": {
+  "value": 0.6903703703703703,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_spearman_g_mean": {
+  "value": 0.3284435115971845,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_top15_accuracy_mean": {
+  "value": 0.7333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_thr_precision_mean": {
+  "value": 0.3899107142857143,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_thr_recall_mean": {
+  "value": 0.5,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_thr_f1_mean": {
+  "value": 0.4313681868743048,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_thr_accuracy_mean": {
+  "value": 0.6666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_RFReg[TS]_pooled_mae": {
+  "value": 0.17972064018896633,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column pooled_mae",
+  "derived": null
+ },
+ "agg_RFReg[TS]_pooled_rmse": {
+  "value": 0.23908947652630497,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column pooled_rmse",
+  "derived": null
+ },
+ "agg_RFReg[TS]_pooled_r2": {
+  "value": 0.09040570783400403,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=RFReg[TS], column pooled_r2",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_P@5_mean": {
+  "value": 0.6,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column P@5_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_P@10_mean": {
+  "value": 0.475,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column P@10_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_P@15_mean": {
+  "value": 0.38333333333333336,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column P@15_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_P@15_std": {
+  "value": 0.12619796324000607,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column P@15_std",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_P@15_min": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column P@15_min",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_P@15_max": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column P@15_max",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_NDCG@15_mean": {
+  "value": 0.4716529139609772,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column NDCG@15_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_roc_auc_mean": {
+  "value": 0.6537037037037037,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column roc_auc_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_spearman_g_mean": {
+  "value": 0.3177041819144185,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column spearman_g_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_top15_accuracy_mean": {
+  "value": 0.6916666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column top15_accuracy_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_thr_precision_mean": {
+  "value": 0.33141523162745573,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column thr_precision_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_thr_recall_mean": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column thr_recall_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_thr_f1_mean": {
+  "value": 0.40053061704441895,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column thr_f1_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_thr_accuracy_mean": {
+  "value": 0.625,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column thr_accuracy_mean",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_pooled_mae": {
+  "value": 0.17976043125520283,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column pooled_mae",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_pooled_rmse": {
+  "value": 0.24184738680416662,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column pooled_rmse",
+  "derived": null
+ },
+ "agg_HGBReg[TS]_pooled_r2": {
+  "value": 0.06930023899666571,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=HGBReg[TS], column pooled_r2",
+  "derived": null
+ },
+ "agg_no_change(regression)_pooled_mae": {
+  "value": 0.19129649132174814,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=no_change(regression), column pooled_mae",
+  "derived": null
+ },
+ "agg_no_change(regression)_pooled_rmse": {
+  "value": 0.25397851774305774,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=no_change(regression), column pooled_rmse",
+  "derived": null
+ },
+ "agg_no_change(regression)_pooled_r2": {
+  "value": -0.02640975904237175,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=no_change(regression), column pooled_r2",
+  "derived": null
+ },
+ "agg_trend3(regression)_pooled_mae": {
+  "value": 0.2112225457094846,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=trend3(regression), column pooled_mae",
+  "derived": null
+ },
+ "agg_trend3(regression)_pooled_rmse": {
+  "value": 0.27751707477075566,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=trend3(regression), column pooled_rmse",
+  "derived": null
+ },
+ "agg_trend3(regression)_pooled_r2": {
+  "value": -0.225479984148248,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_aggregate.csv",
+  "locator": "method=trend3(regression), column pooled_r2",
+  "derived": null
+ },
+ "py_Persistence_2021": {
+  "value": 0.13333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Persistence, year=2021, column P@15",
+  "derived": null
+ },
+ "py_Persistence_2022": {
+  "value": 0.06666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Persistence, year=2022, column P@15",
+  "derived": null
+ },
+ "py_Persistence_2023": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Persistence, year=2023, column P@15",
+  "derived": null
+ },
+ "py_Persistence_2024": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Persistence, year=2024, column P@15",
+  "derived": null
+ },
+ "py_Trend3_2021": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Trend3, year=2021, column P@15",
+  "derived": null
+ },
+ "py_Trend3_2022": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Trend3, year=2022, column P@15",
+  "derived": null
+ },
+ "py_Trend3_2023": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Trend3, year=2023, column P@15",
+  "derived": null
+ },
+ "py_Trend3_2024": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Trend3, year=2024, column P@15",
+  "derived": null
+ },
+ "py_CountRank_2021": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=CountRank, year=2021, column P@15",
+  "derived": null
+ },
+ "py_CountRank_2022": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=CountRank, year=2022, column P@15",
+  "derived": null
+ },
+ "py_CountRank_2023": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=CountRank, year=2023, column P@15",
+  "derived": null
+ },
+ "py_CountRank_2024": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=CountRank, year=2024, column P@15",
+  "derived": null
+ },
+ "py_EmergenceScore_2021": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=EmergenceScore, year=2021, column P@15",
+  "derived": null
+ },
+ "py_EmergenceScore_2022": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=EmergenceScore, year=2022, column P@15",
+  "derived": null
+ },
+ "py_EmergenceScore_2023": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=EmergenceScore, year=2023, column P@15",
+  "derived": null
+ },
+ "py_EmergenceScore_2024": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=EmergenceScore, year=2024, column P@15",
+  "derived": null
+ },
+ "py_ES_share_change_2021": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=ES_share_change, year=2021, column P@15",
+  "derived": null
+ },
+ "py_ES_share_change_2022": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=ES_share_change, year=2022, column P@15",
+  "derived": null
+ },
+ "py_ES_share_change_2023": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=ES_share_change, year=2023, column P@15",
+  "derived": null
+ },
+ "py_ES_share_change_2024": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=ES_share_change, year=2024, column P@15",
+  "derived": null
+ },
+ "py_LR[T]_2021": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=LR[T], year=2021, column P@15",
+  "derived": null
+ },
+ "py_LR[T]_2022": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=LR[T], year=2022, column P@15",
+  "derived": null
+ },
+ "py_LR[T]_2023": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=LR[T], year=2023, column P@15",
+  "derived": null
+ },
+ "py_LR[T]_2024": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=LR[T], year=2024, column P@15",
+  "derived": null
+ },
+ "py_RF[T]_2021": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RF[T], year=2021, column P@15",
+  "derived": null
+ },
+ "py_RF[T]_2022": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RF[T], year=2022, column P@15",
+  "derived": null
+ },
+ "py_RF[T]_2023": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RF[T], year=2023, column P@15",
+  "derived": null
+ },
+ "py_RF[T]_2024": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RF[T], year=2024, column P@15",
+  "derived": null
+ },
+ "py_HGB[T]_2021": {
+  "value": 0.6,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGB[T], year=2021, column P@15",
+  "derived": null
+ },
+ "py_HGB[T]_2022": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGB[T], year=2022, column P@15",
+  "derived": null
+ },
+ "py_HGB[T]_2023": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGB[T], year=2023, column P@15",
+  "derived": null
+ },
+ "py_HGB[T]_2024": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGB[T], year=2024, column P@15",
+  "derived": null
+ },
+ "py_Ridge[T]_2021": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Ridge[T], year=2021, column P@15",
+  "derived": null
+ },
+ "py_Ridge[T]_2022": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Ridge[T], year=2022, column P@15",
+  "derived": null
+ },
+ "py_Ridge[T]_2023": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Ridge[T], year=2023, column P@15",
+  "derived": null
+ },
+ "py_Ridge[T]_2024": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Ridge[T], year=2024, column P@15",
+  "derived": null
+ },
+ "py_RFReg[T]_2021": {
+  "value": 0.6,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RFReg[T], year=2021, column P@15",
+  "derived": null
+ },
+ "py_RFReg[T]_2022": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RFReg[T], year=2022, column P@15",
+  "derived": null
+ },
+ "py_RFReg[T]_2023": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RFReg[T], year=2023, column P@15",
+  "derived": null
+ },
+ "py_RFReg[T]_2024": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RFReg[T], year=2024, column P@15",
+  "derived": null
+ },
+ "py_HGBReg[T]_2021": {
+  "value": 0.6,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGBReg[T], year=2021, column P@15",
+  "derived": null
+ },
+ "py_HGBReg[T]_2022": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGBReg[T], year=2022, column P@15",
+  "derived": null
+ },
+ "py_HGBReg[T]_2023": {
+  "value": 0.13333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGBReg[T], year=2023, column P@15",
+  "derived": null
+ },
+ "py_HGBReg[T]_2024": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGBReg[T], year=2024, column P@15",
+  "derived": null
+ },
+ "py_LR[TS]_2021": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=LR[TS], year=2021, column P@15",
+  "derived": null
+ },
+ "py_LR[TS]_2022": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=LR[TS], year=2022, column P@15",
+  "derived": null
+ },
+ "py_LR[TS]_2023": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=LR[TS], year=2023, column P@15",
+  "derived": null
+ },
+ "py_LR[TS]_2024": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=LR[TS], year=2024, column P@15",
+  "derived": null
+ },
+ "py_RF[TS]_2021": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RF[TS], year=2021, column P@15",
+  "derived": null
+ },
+ "py_RF[TS]_2022": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RF[TS], year=2022, column P@15",
+  "derived": null
+ },
+ "py_RF[TS]_2023": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RF[TS], year=2023, column P@15",
+  "derived": null
+ },
+ "py_RF[TS]_2024": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RF[TS], year=2024, column P@15",
+  "derived": null
+ },
+ "py_HGB[TS]_2021": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGB[TS], year=2021, column P@15",
+  "derived": null
+ },
+ "py_HGB[TS]_2022": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGB[TS], year=2022, column P@15",
+  "derived": null
+ },
+ "py_HGB[TS]_2023": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGB[TS], year=2023, column P@15",
+  "derived": null
+ },
+ "py_HGB[TS]_2024": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGB[TS], year=2024, column P@15",
+  "derived": null
+ },
+ "py_Ridge[TS]_2021": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Ridge[TS], year=2021, column P@15",
+  "derived": null
+ },
+ "py_Ridge[TS]_2022": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Ridge[TS], year=2022, column P@15",
+  "derived": null
+ },
+ "py_Ridge[TS]_2023": {
+  "value": 0.3333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Ridge[TS], year=2023, column P@15",
+  "derived": null
+ },
+ "py_Ridge[TS]_2024": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=Ridge[TS], year=2024, column P@15",
+  "derived": null
+ },
+ "py_RFReg[TS]_2021": {
+  "value": 0.5333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RFReg[TS], year=2021, column P@15",
+  "derived": null
+ },
+ "py_RFReg[TS]_2022": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RFReg[TS], year=2022, column P@15",
+  "derived": null
+ },
+ "py_RFReg[TS]_2023": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RFReg[TS], year=2023, column P@15",
+  "derived": null
+ },
+ "py_RFReg[TS]_2024": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=RFReg[TS], year=2024, column P@15",
+  "derived": null
+ },
+ "py_HGBReg[TS]_2021": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGBReg[TS], year=2021, column P@15",
+  "derived": null
+ },
+ "py_HGBReg[TS]_2022": {
+  "value": 0.4666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGBReg[TS], year=2022, column P@15",
+  "derived": null
+ },
+ "py_HGBReg[TS]_2023": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGBReg[TS], year=2023, column P@15",
+  "derived": null
+ },
+ "py_HGBReg[TS]_2024": {
+  "value": 0.4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/metrics_per_year.csv",
+  "locator": "method=HGBReg[TS], year=2024, column P@15",
+  "derived": null
+ },
+ "null_mean": {
+  "value": 15.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.null_mean_H",
+  "derived": null
+ },
+ "mc_ok": {
+  "value": true,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "all monte_carlo_check[].ok",
+  "derived": null
+ },
+ "null_H_Persistence": {
+  "value": 11,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['Persistence'].H",
+  "derived": null
+ },
+ "null_p_Persistence": {
+  "value": 0.9411180578865879,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['Persistence'].p_one_sided",
+  "derived": null
+ },
+ "null_H_Trend3": {
+  "value": 17,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['Trend3'].H",
+  "derived": null
+ },
+ "null_p_Trend3": {
+  "value": 0.3003118921474116,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['Trend3'].p_one_sided",
+  "derived": null
+ },
+ "null_H_CountRank": {
+  "value": 15,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['CountRank'].H",
+  "derived": null
+ },
+ "null_p_CountRank": {
+  "value": 0.5621385191590005,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['CountRank'].p_one_sided",
+  "derived": null
+ },
+ "null_H_EmergenceScore": {
+  "value": 17,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['EmergenceScore'].H",
+  "derived": null
+ },
+ "null_p_EmergenceScore": {
+  "value": 0.3003118921474116,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['EmergenceScore'].p_one_sided",
+  "derived": null
+ },
+ "null_H_ES_share_change": {
+  "value": 21,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['ES_share_change'].H",
+  "derived": null
+ },
+ "null_p_ES_share_change": {
+  "value": 0.032006083696044525,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['ES_share_change'].p_one_sided",
+  "derived": null
+ },
+ "null_H_LR[T]": {
+  "value": 30,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['LR[T]'].H",
+  "derived": null
+ },
+ "null_p_LR[T]": {
+  "value": 9.431974383182552e-07,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['LR[T]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_RF[T]": {
+  "value": 29,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['RF[T]'].H",
+  "derived": null
+ },
+ "null_p_RF[T]": {
+  "value": 4.424854714615979e-06,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['RF[T]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_HGB[T]": {
+  "value": 27,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['HGB[T]'].H",
+  "derived": null
+ },
+ "null_p_HGB[T]": {
+  "value": 7.24359581384073e-05,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['HGB[T]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_Ridge[T]": {
+  "value": 28,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['Ridge[T]'].H",
+  "derived": null
+ },
+ "null_p_Ridge[T]": {
+  "value": 1.8801295652187982e-05,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['Ridge[T]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_RFReg[T]": {
+  "value": 30,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['RFReg[T]'].H",
+  "derived": null
+ },
+ "null_p_RFReg[T]": {
+  "value": 9.431974383182552e-07,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['RFReg[T]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_HGBReg[T]": {
+  "value": 24,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['HGBReg[T]'].H",
+  "derived": null
+ },
+ "null_p_HGBReg[T]": {
+  "value": 0.0023250026031621613,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['HGBReg[T]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_LR[TS]": {
+  "value": 27,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['LR[TS]'].H",
+  "derived": null
+ },
+ "null_p_LR[TS]": {
+  "value": 7.24359581384073e-05,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['LR[TS]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_RF[TS]": {
+  "value": 28,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['RF[TS]'].H",
+  "derived": null
+ },
+ "null_p_RF[TS]": {
+  "value": 1.8801295652187982e-05,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['RF[TS]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_HGB[TS]": {
+  "value": 22,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['HGB[TS]'].H",
+  "derived": null
+ },
+ "null_p_HGB[TS]": {
+  "value": 0.014647278421242787,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['HGB[TS]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_Ridge[TS]": {
+  "value": 27,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['Ridge[TS]'].H",
+  "derived": null
+ },
+ "null_p_Ridge[TS]": {
+  "value": 7.24359581384073e-05,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['Ridge[TS]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_RFReg[TS]": {
+  "value": 28,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['RFReg[TS]'].H",
+  "derived": null
+ },
+ "null_p_RFReg[TS]": {
+  "value": 1.8801295652187982e-05,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['RFReg[TS]'].p_one_sided",
+  "derived": null
+ },
+ "null_H_HGBReg[TS]": {
+  "value": 23,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['HGBReg[TS]'].H",
+  "derived": null
+ },
+ "null_p_HGBReg[TS]": {
+  "value": 0.006113822341342689,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "top15_pred.methods['HGBReg[TS]'].p_one_sided",
+  "derived": null
+ },
+ "null_years": {
+  "value": 4,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "len(top15_pred.year_params_(N,positives,K))",
+  "derived": null
+ },
+ "null_per_year_expect": {
+  "value": 3.75,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "year_params[0]: K * positives / N",
+  "derived": "expected hits per year under random top-15 selection"
+ },
+ "null_selections_total": {
+  "value": 60,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "sum of K over year_params",
+  "derived": "number of topics each method selects over the four test years"
+ },
+ "recount_hits_CountRank": {
+  "value": 15,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=CountRank: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_ES_share_change": {
+  "value": 21,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=ES_share_change: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_EmergenceScore": {
+  "value": 17,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=EmergenceScore: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_HGBReg[TS]": {
+  "value": 23,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=HGBReg[TS]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_HGBReg[T]": {
+  "value": 24,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=HGBReg[T]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_HGB[TS]": {
+  "value": 22,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=HGB[TS]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_HGB[T]": {
+  "value": 27,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=HGB[T]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_LR[TS]": {
+  "value": 27,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=LR[TS]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_LR[T]": {
+  "value": 30,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=LR[T]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_Persistence": {
+  "value": 11,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=Persistence: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_RFReg[TS]": {
+  "value": 28,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=RFReg[TS]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_RFReg[T]": {
+  "value": 30,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=RFReg[T]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_RF[TS]": {
+  "value": 28,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=RF[TS]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_RF[T]": {
+  "value": 29,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=RF[T]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_Ridge[TS]": {
+  "value": 27,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=Ridge[TS]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_Ridge[T]": {
+  "value": 28,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=Ridge[T]: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "recount_hits_Trend3": {
+  "value": 17,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/predictions.parquet",
+  "locator": "method=Trend3: count of rows with top15_pred and label=1",
+  "derived": "recounted from predictions; equals H in random_null.json"
+ },
+ "null_lower_persistence": {
+  "value": 0.11413292528837206,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/primary/random_null.json",
+  "locator": "sum(null_pmf[0..11])",
+  "derived": "lower tail P(H <= H_persistence), derived from the saved pmf"
+ },
+ "S1_C1_delta": {
+  "value": 0.21666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C1, rule=top-15, column delta",
+  "derived": null
+ },
+ "S1_C1_p_raw": {
+  "value": 0.015598440155984402,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C1, rule=top-15, column p_raw",
+  "derived": null
+ },
+ "S1_C1_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C1, rule=top-15, column W",
+  "derived": null
+ },
+ "S1_C2_delta": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C2, rule=top-15, column delta",
+  "derived": null
+ },
+ "S1_C2_p_raw": {
+  "value": 0.029397060293970604,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C2, rule=top-15, column p_raw",
+  "derived": null
+ },
+ "S1_C2_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C2, rule=top-15, column W",
+  "derived": null
+ },
+ "S1_C3_delta": {
+  "value": 0.21666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C3, rule=top-15, column delta",
+  "derived": null
+ },
+ "S1_C3_p_raw": {
+  "value": 0.03189681031896811,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C3, rule=top-15, column p_raw",
+  "derived": null
+ },
+ "S1_C3_W": {
+  "value": 3.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C3, rule=top-15, column W",
+  "derived": null
+ },
+ "S1_C4_delta": {
+  "value": 0.25,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C4, rule=top-15, column delta",
+  "derived": null
+ },
+ "S1_C4_p_raw": {
+  "value": 0.0033996600339966003,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C4, rule=top-15, column p_raw",
+  "derived": null
+ },
+ "S1_C4_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C4, rule=top-15, column W",
+  "derived": null
+ },
+ "S1_C5_delta": {
+  "value": 0.23333333333333334,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C5, rule=top-15, column delta",
+  "derived": null
+ },
+ "S1_C5_p_raw": {
+  "value": 0.006799320067993201,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C5, rule=top-15, column p_raw",
+  "derived": null
+ },
+ "S1_C5_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C5, rule=top-15, column W",
+  "derived": null
+ },
+ "S1_C6_delta": {
+  "value": 0.25,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C6, rule=top-15, column delta",
+  "derived": null
+ },
+ "S1_C6_p_raw": {
+  "value": 0.004199580041995801,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C6, rule=top-15, column p_raw",
+  "derived": null
+ },
+ "S1_C6_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C6, rule=top-15, column W",
+  "derived": null
+ },
+ "S1_C7_delta": {
+  "value": -0.016666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C7, rule=top-15, column delta",
+  "derived": null
+ },
+ "S1_C7_p_raw": {
+  "value": 0.7694230576942306,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C7, rule=top-15, column p_raw",
+  "derived": null
+ },
+ "S1_C7_W": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C7, rule=top-15, column W",
+  "derived": null
+ },
+ "S1_C8_delta": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C8, rule=top-15, column delta",
+  "derived": null
+ },
+ "S1_C8_p_raw": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C8, rule=top-15, column p_raw",
+  "derived": null
+ },
+ "S1_C8_W": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C8, rule=top-15, column W",
+  "derived": null
+ },
+ "S1_C9_delta": {
+  "value": 0.016666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C9, rule=top-15, column delta",
+  "derived": null
+ },
+ "S1_C9_p_raw": {
+  "value": 0.6291370862913709,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C9, rule=top-15, column p_raw",
+  "derived": null
+ },
+ "S1_C9_W": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/comparisons.csv",
+  "locator": "comparison=C9, rule=top-15, column W",
+  "derived": null
+ },
+ "S1_pos": {
+  "value": {
+   "2021": 11,
+   "2022": 9,
+   "2023": 8,
+   "2024": 10
+  },
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S1/metrics_per_year.csv",
+  "locator": "method=Trend3, column positives, per year",
+  "derived": null
+ },
+ "S2_C1[TS+oa]_delta": {
+  "value": 0.18333333333333332,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C1[TS+oa], column delta",
+  "derived": null
+ },
+ "S2_C1[TS+oa]_p_raw": {
+  "value": 0.10848915108489152,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C1[TS+oa], column p_raw",
+  "derived": null
+ },
+ "S2_C1[TS+oa]_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C1[TS+oa], column W",
+  "derived": null
+ },
+ "S2_C1[TS+oa]_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C1[TS+oa], column L",
+  "derived": null
+ },
+ "S2_C2[TS+oa]_delta": {
+  "value": 0.16666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C2[TS+oa], column delta",
+  "derived": null
+ },
+ "S2_C2[TS+oa]_p_raw": {
+  "value": 0.131986801319868,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C2[TS+oa], column p_raw",
+  "derived": null
+ },
+ "S2_C2[TS+oa]_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C2[TS+oa], column W",
+  "derived": null
+ },
+ "S2_C2[TS+oa]_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C2[TS+oa], column L",
+  "derived": null
+ },
+ "S2_C3[TS+oa]_delta": {
+  "value": 0.05,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C3[TS+oa], column delta",
+  "derived": null
+ },
+ "S2_C3[TS+oa]_p_raw": {
+  "value": 0.7213278672132787,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C3[TS+oa], column p_raw",
+  "derived": null
+ },
+ "S2_C3[TS+oa]_W": {
+  "value": 2.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C3[TS+oa], column W",
+  "derived": null
+ },
+ "S2_C3[TS+oa]_L": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C3[TS+oa], column L",
+  "derived": null
+ },
+ "S2_C4[TS+oa]_delta": {
+  "value": 0.2833333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C4[TS+oa], column delta",
+  "derived": null
+ },
+ "S2_C4[TS+oa]_p_raw": {
+  "value": 0.0051994800519948,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C4[TS+oa], column p_raw",
+  "derived": null
+ },
+ "S2_C4[TS+oa]_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C4[TS+oa], column W",
+  "derived": null
+ },
+ "S2_C4[TS+oa]_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C4[TS+oa], column L",
+  "derived": null
+ },
+ "S2_C5[TS+oa]_delta": {
+  "value": 0.26666666666666666,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C5[TS+oa], column delta",
+  "derived": null
+ },
+ "S2_C5[TS+oa]_p_raw": {
+  "value": 0.003999600039996,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C5[TS+oa], column p_raw",
+  "derived": null
+ },
+ "S2_C5[TS+oa]_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C5[TS+oa], column W",
+  "derived": null
+ },
+ "S2_C5[TS+oa]_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C5[TS+oa], column L",
+  "derived": null
+ },
+ "S2_C6[TS+oa]_delta": {
+  "value": 0.15,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C6[TS+oa], column delta",
+  "derived": null
+ },
+ "S2_C6[TS+oa]_p_raw": {
+  "value": 0.13258674132586742,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C6[TS+oa], column p_raw",
+  "derived": null
+ },
+ "S2_C6[TS+oa]_W": {
+  "value": 4.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C6[TS+oa], column W",
+  "derived": null
+ },
+ "S2_C6[TS+oa]_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C6[TS+oa], column L",
+  "derived": null
+ },
+ "S2_C7[TS+oa]_delta": {
+  "value": -0.03333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C7[TS+oa], column delta",
+  "derived": null
+ },
+ "S2_C7[TS+oa]_p_raw": {
+  "value": 0.5327467253274673,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C7[TS+oa], column p_raw",
+  "derived": null
+ },
+ "S2_C7[TS+oa]_W": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C7[TS+oa], column W",
+  "derived": null
+ },
+ "S2_C7[TS+oa]_L": {
+  "value": 3.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C7[TS+oa], column L",
+  "derived": null
+ },
+ "S2_C8[TS+oa]_delta": {
+  "value": -0.03333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C8[TS+oa], column delta",
+  "derived": null
+ },
+ "S2_C8[TS+oa]_p_raw": {
+  "value": 0.587941205879412,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C8[TS+oa], column p_raw",
+  "derived": null
+ },
+ "S2_C8[TS+oa]_W": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C8[TS+oa], column W",
+  "derived": null
+ },
+ "S2_C8[TS+oa]_L": {
+  "value": 2.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C8[TS+oa], column L",
+  "derived": null
+ },
+ "S2_C9[TS+oa]_delta": {
+  "value": -0.11666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C9[TS+oa], column delta",
+  "derived": null
+ },
+ "S2_C9[TS+oa]_p_raw": {
+  "value": 0.04329567043295671,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C9[TS+oa], column p_raw",
+  "derived": null
+ },
+ "S2_C9[TS+oa]_W": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C9[TS+oa], column W",
+  "derived": null
+ },
+ "S2_C9[TS+oa]_L": {
+  "value": 3.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S2/comparisons.csv",
+  "locator": "comparison=C9[TS+oa], column L",
+  "derived": null
+ },
+ "S3_C1_delta": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C1, column delta",
+  "derived": null
+ },
+ "S3_C1_p_raw": {
+  "value": 0.10418958104189581,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C1, column p_raw",
+  "derived": null
+ },
+ "S3_C1_W": {
+  "value": 3.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C1, column W",
+  "derived": null
+ },
+ "S3_C1_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C1, column L",
+  "derived": null
+ },
+ "S3_C2_delta": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C2, column delta",
+  "derived": null
+ },
+ "S3_C2_p_raw": {
+  "value": 0.10438956104389562,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C2, column p_raw",
+  "derived": null
+ },
+ "S3_C2_W": {
+  "value": 3.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C2, column W",
+  "derived": null
+ },
+ "S3_C2_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C2, column L",
+  "derived": null
+ },
+ "S3_C3_delta": {
+  "value": 0.11111111111111112,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C3, column delta",
+  "derived": null
+ },
+ "S3_C3_p_raw": {
+  "value": 0.35696430356964304,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C3, column p_raw",
+  "derived": null
+ },
+ "S3_C3_W": {
+  "value": 2.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C3, column W",
+  "derived": null
+ },
+ "S3_C3_L": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C3, column L",
+  "derived": null
+ },
+ "S3_C4_delta": {
+  "value": 0.2888888888888889,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C4, column delta",
+  "derived": null
+ },
+ "S3_C4_p_raw": {
+  "value": 0.0059994000599940004,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C4, column p_raw",
+  "derived": null
+ },
+ "S3_C4_W": {
+  "value": 3.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C4, column W",
+  "derived": null
+ },
+ "S3_C4_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C4, column L",
+  "derived": null
+ },
+ "S3_C5_delta": {
+  "value": 0.2888888888888889,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C5, column delta",
+  "derived": null
+ },
+ "S3_C5_p_raw": {
+  "value": 0.010198980101989802,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C5, column p_raw",
+  "derived": null
+ },
+ "S3_C5_W": {
+  "value": 3.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C5, column W",
+  "derived": null
+ },
+ "S3_C5_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C5, column L",
+  "derived": null
+ },
+ "S3_C6_delta": {
+  "value": 0.2,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C6, column delta",
+  "derived": null
+ },
+ "S3_C6_p_raw": {
+  "value": 0.05349465053494651,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C6, column p_raw",
+  "derived": null
+ },
+ "S3_C6_W": {
+  "value": 3.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C6, column W",
+  "derived": null
+ },
+ "S3_C6_L": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C6, column L",
+  "derived": null
+ },
+ "S3_C7_delta": {
+  "value": -0.044444444444444446,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C7, column delta",
+  "derived": null
+ },
+ "S3_C7_p_raw": {
+  "value": 0.2790720927907209,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C7, column p_raw",
+  "derived": null
+ },
+ "S3_C7_W": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C7, column W",
+  "derived": null
+ },
+ "S3_C7_L": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C7, column L",
+  "derived": null
+ },
+ "S3_C8_delta": {
+  "value": -0.06666666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C8, column delta",
+  "derived": null
+ },
+ "S3_C8_p_raw": {
+  "value": 0.12468753124687532,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C8, column p_raw",
+  "derived": null
+ },
+ "S3_C8_W": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C8, column W",
+  "derived": null
+ },
+ "S3_C8_L": {
+  "value": 1.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C8, column L",
+  "derived": null
+ },
+ "S3_C9_delta": {
+  "value": -0.13333333333333333,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C9, column delta",
+  "derived": null
+ },
+ "S3_C9_p_raw": {
+  "value": 0.015598440155984402,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C9, column p_raw",
+  "derived": null
+ },
+ "S3_C9_W": {
+  "value": 0.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C9, column W",
+  "derived": null
+ },
+ "S3_C9_L": {
+  "value": 3.0,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S3/comparisons.csv",
+  "locator": "comparison=C9, column L",
+  "derived": null
+ },
+ "S4_RFReg[TS]_over_seeds_mean": {
+  "value": 0.44833333333333336,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RFReg[TS], column P@15_mean__over_seeds_mean",
+  "derived": null
+ },
+ "S4_RFReg[TS]_over_seeds_std": {
+  "value": 0.016573815433529242,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RFReg[TS], column P@15_mean__over_seeds_std",
+  "derived": null
+ },
+ "S4_RFReg[TS]_over_seeds_min": {
+  "value": 0.43333333333333335,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RFReg[TS], column P@15_mean__over_seeds_min",
+  "derived": null
+ },
+ "S4_RFReg[TS]_over_seeds_max": {
+  "value": 0.48333333333333334,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RFReg[TS], column P@15_mean__over_seeds_max",
+  "derived": null
+ },
+ "S4_RFReg[T]_over_seeds_mean": {
+  "value": 0.47000000000000003,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RFReg[T], column P@15_mean__over_seeds_mean",
+  "derived": null
+ },
+ "S4_RFReg[T]_over_seeds_std": {
+  "value": 0.020487876571761966,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RFReg[T], column P@15_mean__over_seeds_std",
+  "derived": null
+ },
+ "S4_RFReg[T]_over_seeds_min": {
+  "value": 0.43333333333333335,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RFReg[T], column P@15_mean__over_seeds_min",
+  "derived": null
+ },
+ "S4_RFReg[T]_over_seeds_max": {
+  "value": 0.5,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RFReg[T], column P@15_mean__over_seeds_max",
+  "derived": null
+ },
+ "S4_RF[TS]_over_seeds_mean": {
+  "value": 0.43,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RF[TS], column P@15_mean__over_seeds_mean",
+  "derived": null
+ },
+ "S4_RF[TS]_over_seeds_std": {
+  "value": 0.007027283689263073,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RF[TS], column P@15_mean__over_seeds_std",
+  "derived": null
+ },
+ "S4_RF[TS]_over_seeds_min": {
+  "value": 0.4166666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RF[TS], column P@15_mean__over_seeds_min",
+  "derived": null
+ },
+ "S4_RF[TS]_over_seeds_max": {
+  "value": 0.43333333333333335,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RF[TS], column P@15_mean__over_seeds_max",
+  "derived": null
+ },
+ "S4_RF[T]_over_seeds_mean": {
+  "value": 0.4616666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RF[T], column P@15_mean__over_seeds_mean",
+  "derived": null
+ },
+ "S4_RF[T]_over_seeds_std": {
+  "value": 0.022291558497487637,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RF[T], column P@15_mean__over_seeds_std",
+  "derived": null
+ },
+ "S4_RF[T]_over_seeds_min": {
+  "value": 0.4166666666666667,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RF[T], column P@15_mean__over_seeds_min",
+  "derived": null
+ },
+ "S4_RF[T]_over_seeds_max": {
+  "value": 0.48333333333333334,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S4/seed_summary.csv",
+  "locator": "base=RF[T], column P@15_mean__over_seeds_max",
+  "derived": null
+ },
+ "S5_poisson_agree": {
+  "value": 0.8371000000000002,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S5/label_stability.json",
+  "locator": "poisson.test_pooled_agreement",
+  "derived": null
+ },
+ "S5_poisson_retain": {
+  "value": 0.6741999999999999,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S5/label_stability.json",
+  "locator": "poisson.test_pooled_positive_retention",
+  "derived": null
+ },
+ "S5_poisson_qmin": {
+  "value": 0.375,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S5/label_stability.json",
+  "locator": "poisson.test_positive_retention_quantiles['0.0']",
+  "derived": null
+ },
+ "S5_poisson_qmed": {
+  "value": 0.665,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S5/label_stability.json",
+  "locator": "poisson.test_positive_retention_quantiles['0.5']",
+  "derived": null
+ },
+ "S5_multinomial_agree": {
+  "value": 0.8374000000000003,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S5/label_stability.json",
+  "locator": "multinomial.test_pooled_agreement",
+  "derived": null
+ },
+ "S5_multinomial_retain": {
+  "value": 0.6748,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S5/label_stability.json",
+  "locator": "multinomial.test_pooled_positive_retention",
+  "derived": null
+ },
+ "S5_multinomial_qmin": {
+  "value": 0.379,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S5/label_stability.json",
+  "locator": "multinomial.test_positive_retention_quantiles['0.0']",
+  "derived": null
+ },
+ "S5_multinomial_qmed": {
+  "value": 0.668,
+  "source": "experiments/classification/outputs/run_20261212T112422Z/sensitivity/S5/label_stability.json",
+  "locator": "multinomial.test_positive_retention_quantiles['0.5']",
+  "derived": null
+ }
+}

@@ -1,0 +1,84 @@
+{
+  "source": "OpenAlex (https://openalex.org), metadata licensed CC0",
+  "endpoint": "https://api.openalex.org/works",
+  "access_date_utc": "2026-12-03T12:04:08+00:00",
+  "filters": {
+    "primary_topic.subfield.id": "1702",
+    "has_abstract": "true",
+    "language": "en",
+    "type": "article|preprint|conference-paper"
+  },
+  "years": [
+    2013,
+    2025
+  ],
+  "sample_fraction": 0.05,
+  "per_year": {
+    "2013": {
+      "population": 31271,
+      "requested": 1564,
+      "retrieved": 1564
+    },
+    "2014": {
+      "population": 32559,
+      "requested": 1628,
+      "retrieved": 1628
+    },
+    "2015": {
+      "population": 33010,
+      "requested": 1650,
+      "retrieved": 1650
+    },
+    "2016": {
+      "population": 34750,
+      "requested": 1738,
+      "retrieved": 1738
+    },
+    "2017": {
+      "population": 37636,
+      "requested": 1882,
+      "retrieved": 1882
+    },
+    "2018": {
+      "population": 45752,
+      "requested": 2288,
+      "retrieved": 2288
+    },
+    "2019": {
+      "population": 54475,
+      "requested": 2724,
+      "retrieved": 2724
+    },
+    "2020": {
+      "population": 61584,
+      "requested": 3079,
+      "retrieved": 3079
+    },
+    "2021": {
+      "population": 73406,
+      "requested": 3670,
+      "retrieved": 3670
+    },
+    "2022": {
+      "population": 78458,
+      "requested": 3923,
+      "retrieved": 3923
+    },
+    "2023": {
+      "population": 95469,
+      "requested": 4773,
+      "retrieved": 4773
+    },
+    "2024": {
+      "population": 119938,
+      "requested": 5997,
+      "retrieved": 5997
+    },
+    "2025": {
+      "population": 153931,
+      "requested": 7697,
+      "retrieved": 7697
+    }
+  },
+  "total_retrieved": 42613
+}

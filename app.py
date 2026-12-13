@@ -473,7 +473,7 @@ def page_insights():
 def page_method():
     st.title("Methodology")
     doc = ROOT / "docs" / "methodology.md"
-    st.markdown(doc.read_text() if doc.exists() else "docs/methodology.md not found.")
+    st.markdown(doc.read_text(encoding="utf-8") if doc.exists() else "docs/methodology.md not found.")
     st.subheader("Topic-model diagnostics")
     ks, cm = D["k_sweep"], D["cluster_method_comparison"]
     if ks is not None:
